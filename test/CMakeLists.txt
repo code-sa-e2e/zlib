@@ -323,3 +323,5 @@ if(ZLIB_INSTALL)
         PROPERTIES
             FIXTURES_REQUIRED as_config)
 endif(ZLIB_INSTALL)
+
+add_subdirectory(client_usage)
